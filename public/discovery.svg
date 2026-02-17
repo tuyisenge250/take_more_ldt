@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="288" viewBox="0 0 288 288">
+  <defs>
+    <style>
+      .cls-1, .cls-5 {
+        fill: #495d69;
+      }
+
+      .cls-1 {
+        opacity: 0.05;
+      }
+
+      .cls-2 {
+        fill: #c1cf16;
+      }
+
+      .cls-3, .cls-6 {
+        opacity: 0.81;
+      }
+
+      .cls-4, .cls-6 {
+        fill: none;
+        stroke: #c1cf16;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 8px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2" data-name="Layer 2">
+    <g id="Layer_1-2" data-name="Layer 1">
+      <g>
+        <rect class="cls-1" y="72" width="288" height="144" rx="72"/>
+        <g>
+          <circle class="cls-2" cx="144" cy="97" r="16">
+          <animate attributeName="r" begin="0s" dur="1s" repeatCount="indefinite" from="9" to="16"/>
+          <animate attributeName="opacity"
+             values="0;0;1;1;0;0" dur="1s"
+             repeatCount="indefinite"/>
+             </circle>
+          
+        </g>
+        <g class="cls-3">
+          <path class="cls-5" d="M144,8A100,100,0,1,1,44,108,100.11,100.11,0,0,1,144,8m0-8A108,108,0,1,0,252,108,108,108,0,0,0,144,0Z"/>
+        </g>
+        <g class="cls-3">
+          <path class="cls-5" d="M144,233a19,19,0,0,1,19,19v9a19,19,0,0,1-38,0v-9a19,19,0,0,1,19-19m0-8h0a27,27,0,0,0-27,27v9a27,27,0,0,0,27,27h0a27,27,0,0,0,27-27v-9a27,27,0,0,0-27-27Z"/>
+        </g>
+        <g class="cls-3">
+          <path class="cls-5" d="M144,58.06a37,37,0,0,1,37,37c0,14.46-4.59,21.34-9.91,29.32-5.7,8.56-12.15,18.23-12.57,36.31-2,1-6.92,2.31-14.52,2.31s-12.52-1.35-14.52-2.31c-.42-18.08-6.87-27.75-12.57-36.31-5.32-8-9.91-14.86-9.91-29.32a37,37,0,0,1,37-37m0-8a45,45,0,0,0-45,45c0,33.75,22.5,33.75,22.5,67.5,0,5.63,11.25,8.44,22.5,8.44s22.5-2.81,22.5-8.44c0-33.75,22.5-33.75,22.5-67.5a45,45,0,0,0-45-45Z"/>
+        </g>
+        <path class="cls-6" d="M162,29a81.07,81.07,0,0,1,49.36,34">
+        <animateTransform attributeType="xml" attributeName="transform" type="rotate" from="360 144 108" to="0 144 108" dur="5s" additive="sum" repeatCount="indefinite" />
+             </path>
+      </g>
+    </g>
+  </g>
+</svg>

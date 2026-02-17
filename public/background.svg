@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 25.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 1366 650" style="enable-background:new 0 0 1366 650;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#1C2834;}
+	.st1{opacity:0.83;fill:#151F29;enable-background:new    ;}
+	.st2{fill:#18232E;}
+	.st3{fill-rule:evenodd;clip-rule:evenodd;fill:#151F29;}
+	.st4{fill-rule:evenodd;clip-rule:evenodd;fill:#18232E;}
+	.st5{fill:#151F29;}
+	.st6{fill-rule:evenodd;clip-rule:evenodd;fill:#1C2834;}
+</style>
+<g id="Artboard_1">
+	<g id="dashboard">
+		<rect id="dashboard_bg" x="-2" class="st0" width="1368" height="650"/>
+		<g id="nav_left_menu">
+			<rect x="-12" class="st1" width="163" height="650"/>
+			<path id="logo_placeholders" class="st2" d="M195,0h164l0,0v35c0,2.2-1.8,4-4,4H199c-2.2,0-4-1.8-4-4V0L195,0z"/>
+			<path id="hover" class="st3" d="M184.6,133.5h192.8c2.2,0,4,1.8,4,4v68.8c0,2.2-1.8,4-4,4H184.6c-2.2,0-4-1.8-4-4v-68.8
+				C180.6,135.3,182.4,133.5,184.6,133.5z			">
+<animateTransform  accumulate="none" additive="replace" attributeName="transform" attributeType="XML" begin="1s" calcMode="linear" dur="10s" fill="remove" keyTimes="0 ; 0.04 ; 0.06 ; 0.20 ; 0.240 ; 0.260 ; 0.400 ; 0.440 ; 0.460 ; 0.600 ; 0.640 ; 0.660 ; 0.800 ; 0.840 ; 0.860 ; 1" repeatCount="indefinite" restart="always" type="translateY" values="0 0 ; 0 75 ; 0 79 ; 0 79 ; 0 151 ; 0 156 ; 0 156 ; 0 229 ; 0 234 ; 0 234 ; 0 161 ; 0 156 ; 0 156 ; 0 5 ; 0 0 ; 0 0">
+					</animateTransform>
+			</path>
+			<g id="menu_1">
+				<path id="menu_1-2" class="st4" d="M198.8,68.1h48.8c2.2,0,4,1.8,4,4v43c0,2.2-1.8,4-4,4h-48.8c-2.2,0-4-1.8-4-4v-43
+					C194.8,69.9,196.6,68.1,198.8,68.1z"/>
+				<path class="st4" d="M270,82h90v4.9h-90V82z"/>
+				<rect id="Rectangle_21_copy_6" x="270.5" y="96" class="st2" width="62" height="5"/>
+			</g>
+			<g id="menu_2">
+				<path id="menu_1-3" class="st4" d="M198.8,146.1h48.8c2.2,0,4,1.8,4,4v43.1c0,2.2-1.8,4-4,4h-48.8c-2.2,0-4-1.8-4-4v-43.1
+					C194.8,147.9,196.6,146.1,198.8,146.1z"/>
+				<path class="st4" d="M270,160h90v4.9h-90V160z"/>
+				<rect id="Rectangle_21_copy_6-2" x="270.5" y="174" class="st2" width="62" height="5"/>
+			</g>
+			<g id="menu_3">
+				<path id="menu_1-4" class="st4" d="M198.8,225.1h48.8c2.2,0,4,1.8,4,4v43.1c0,2.2-1.8,4-4,4h-48.8c-2.2,0-4-1.8-4-4v-43.1
+					C194.8,226.9,196.6,225.1,198.8,225.1z"/>
+				<path class="st4" d="M270,239h90v4.9h-90V239z"/>
+				<rect id="Rectangle_21_copy_6-3" x="270.5" y="253" class="st2" width="62" height="5"/>
+			</g>
+			<g id="menu_4">
+				<path id="menu_1-5" class="st4" d="M198.8,303.1h48.8c2.2,0,4,1.8,4,4v43c0,2.2-1.8,4-4,4h-48.8c-2.2,0-4-1.8-4-4v-43
+					C194.8,304.9,196.6,303.1,198.8,303.1z"/>
+				<path class="st4" d="M270,317h90v4.9h-90V317z"/>
+				<rect id="Rectangle_21_copy_6-4" x="270.5" y="331" class="st2" width="62" height="5"/>
+			</g>
+			<g id="menu_5">
+				<path id="menu_1-6" class="st4" d="M198.8,381.1h48.8c2.2,0,4,1.8,4,4v43c0,2.2-1.8,4-4,4h-48.8c-2.2,0-4-1.8-4-4v-43
+					C194.8,382.9,196.6,381.1,198.8,381.1z"/>
+				<path class="st4" d="M270,395h90v4.9h-90V395z"/>
+				<rect id="Rectangle_21_copy_6-5" x="270.5" y="409" class="st2" width="62" height="5"/>
+			</g>
+			<g id="menu_6">
+				<path id="menu_1-7" class="st4" d="M198.8,460.1h48.8c2.2,0,4,1.8,4,4v43c0,2.2-1.8,4-4,4h-48.8c-2.2,0-4-1.8-4-4v-43
+					C194.8,461.9,196.6,460.1,198.8,460.1z"/>
+				<path class="st4" d="M270,474h90v4.9h-90V474z"/>
+				<rect id="Rectangle_21_copy_6-6" x="270.5" y="488" class="st2" width="62" height="5"/>
+			</g>
+			<g id="menu_7">
+				<path id="menu_1-8" class="st4" d="M198.8,538.1h48.8c2.2,0,4,1.8,4,4v43c0,2.2-1.8,4-4,4h-48.8c-2.2,0-4-1.8-4-4v-43
+					C194.8,539.9,196.6,538.1,198.8,538.1z"/>
+				<path class="st4" d="M270,552h90v4.9h-90V552z"/>
+				<rect id="Rectangle_21_copy_6-7" x="270.5" y="566" class="st2" width="62" height="5"/>
+			</g>
+			<path id="box" class="st2" d="M200,614h159c2.2,0,4,1.8,4,4v32l0,0H196l0,0v-32C196,615.8,197.8,614,200,614z"/>
+		</g>
+		<g id="main">
+			<path id="main_bg" class="st1" d="M419,0h489c2.2,0,4,1.8,4,4v642c0,2.2-1.8,4-4,4H419c-2.2,0-4-1.8-4-4V4C415,1.8,416.8,0,419,0
+				z"/>
+			<g id="search_bar">
+				<path id="search_bar-2" class="st0" d="M456,34h328c2.2,0,4,1.8,4,4v34c0,2.2-1.8,4-4,4H456c-2.2,0-4-1.8-4-4V38
+					C452,35.8,453.8,34,456,34z"/>
+				<path id="Rounded_Rectangle_4" class="st3" d="M470.3,52.5h75.8c1.4,0,2.6,1.2,2.6,2.6v0c0,1.4-1.2,2.6-2.6,2.6h-75.8
+					c-1.4,0-2.6-1.2-2.6-2.6v0v0C467.7,53.6,468.9,52.5,470.3,52.5z M770.4,49.4c3,0,5.4,2.5,5.4,5.5c0,3-2.5,5.4-5.5,5.4
+					c-3,0-5.4-2.5-5.4-5.4C764.9,51.8,767.4,49.4,770.4,49.4C770.4,49.4,770.4,49.4,770.4,49.4z				">
+<nimateTransform  attributeName="transform" attributeType="XML" dur="5s" keyTimes="0 ; 0.3 ; 0.5 ; 0.8 ; 1" repeatCount="indefinite" type="scale" values="1 1 ; 1.2 1 ; 1.4 1 ; 1.4 1 ; 1 1 ">
+						</nimateTransform>
+				</path>
+			</g>
+			<g id="notification">
+				<path id="notification-2" class="st0" d="M828,34h40c2.2,0,4,1.8,4,4v34c0,2.2-1.8,4-4,4h-40c-2.2,0-4-1.8-4-4V38
+					C824,35.8,825.8,34,828,34z"/>
+				<circle class="st5" cx="847.2" cy="55.8" r="5.7"/>
+			</g>
+			<g id="content_1">
+				<path id="box_" class="st0" d="M456,183h412c2.2,0,4,1.8,4,4v268c0,2.2-1.8,4-4,4H456c-2.2,0-4-1.8-4-4V187
+					C452,184.8,453.8,183,456,183z				">
+<nimateTransform  attributeName="transform" attributeType="XML" begin="0.5s" dur="3s" keyTimes="0 ; 0.25 ; 0.5; 0.75; 1" repeatCount="indefinite" type="scale" values="1 1.1 ;1 1.05 ;1 1 ;1 1.05; 1 1.1">
+						</nimateTransform>
+				</path>
+				<g id="titles_1">
+					<rect id="text_1" x="521" y="128" class="st0" width="114" height="7">
+					
+						<nimateTransform  attributeName="transform" attributeType="XML" begin="0.5s" dur="3s" keyTimes="0 ; 0.25 ; 0.5; 0.75; 1" repeatCount="indefinite" type="scale" values="1 1.1 ;1 1.05 ;1 1 ;1 1.05; 1 1.1">
+						</nimateTransform>
+					</rect>
+					<rect id="text_1_copy" x="521" y="143" class="st0" width="73.8" height="7">
+					
+						<nimateTransform  attributeName="transform" attributeType="XML" begin="0.5s" dur="3s" keyTimes="0 ; 0.25 ; 0.5; 0.75; 1" repeatCount="indefinite" type="scale" values="1 1.1 ;1 1.05 ;1 1 ;1 1.05; 1 1.1">
+						</nimateTransform>
+					</rect>
+					<circle class="st0" cx="481" cy="139" r="28">
+					
+						<nimateTransform  attributeName="ransform" attributeType="XML" begin="0.5s" dur="3s" keyTimes="0 ; 0.25 ; 0.5; 0.75; 1" repeatCount="indefinite" type="scale" values="1 1.1 ;1 1.05 ;1 1 ;1 1.05; 1 1.1">
+						</nimateTransform>
+					</circle>
+					<rect id="text_2" x="771" y="128" class="st0" width="102" height="7">
+					
+						<nimateTransform  attributeName="transform" attributeType="XML" begin="0.5s" dur="3s" keyTimes="0 ; 0.25 ; 0.5; 0.75; 1" repeatCount="indefinite" type="scale" values="1 1.1 ;1 1.05 ;1 1 ;1 1.05; 1 1.1">
+						</nimateTransform>
+					</rect>
+				</g>
+			</g>
+			<g id="content_2">
+				<path id="box_2" class="st0" d="M456,526h191.4c2.2,0,4,1.8,4,4v120l0,0H452l0,0V530C452,527.8,453.8,526,456,526z"/>
+				<path id="box_3" class="st6" d="M677.6,526H869c2.2,0,4,1.8,4,4v120H673.6V530C673.6,527.8,675.4,526,677.6,526z"/>
+				<rect id="text_3" x="452" y="504" class="st0" width="148" height="7"/>
+			</g>
+		</g>
+		<g id="right_menu">
+			<g id="box_right_2">
+				<path id="Rounded_Rectangle_536" class="st2" d="M954,454h371c2.2,0,4,1.8,4,4v188c0,2.2-1.8,4-4,4H954c-2.2,0-4-1.8-4-4V458
+					C950,455.8,951.8,454,954,454z"/>
+				<g id="text">
+					<rect id="Rounded_Rectangle_537" x="988" y="551" class="st0" width="308" height="6"/>
+					<rect id="Rounded_Rectangle_537-2" x="988" y="566" class="st0" width="308" height="6"/>
+					<rect id="Rounded_Rectangle_537-3" x="988" y="583" class="st0" width="308" height="6"/>
+					<rect id="Rounded_Rectangle_537_copy" x="988" y="600" class="st0" width="308" height="6"/>
+					<rect id="Rounded_Rectangle_537_copy-2" x="988" y="617" class="st0" width="297" height="6"/>
+					<path id="Rounded_Rectangle_537-4" class="st6" d="M988,512h214.1v6H988V512z"/>
+					<rect id="Rounded_Rectangle_537-5" x="988" y="496" class="st0" width="308" height="6"/>
+				</g>
+			</g>
+			<path id="Rounded_Rectangle_536-2" class="st0" d="M954,133h371c2.2,0,4,1.8,4,4v267c0,2.2-1.8,4-4,4H954c-2.2,0-4-1.8-4-4V137
+				C950,134.8,951.8,133,954,133z"/>
+			<g id="user_profile">
+				<g id="notification_copy">
+					<path id="notification-3" class="st2" d="M1250,168h42c2.2,0,4,1.8,4,4v42c0,2.2-1.8,4-4,4h-42c-2.2,0-4-1.8-4-4v-42
+						C1246,169.8,1247.8,168,1250,168z"/>
+				</g>
+				<g id="user_profile-2">
+					<circle class="st5" cx="1013.1" cy="193.1" r="25.1"/>
+					<path id="Rounded_Rectangle_528_copy" class="st3" d="M1057,199.8h72.5v7.2H1057V199.8L1057,199.8z"/>
+					<path id="Rounded_Rectangle_528_copy_2" class="st3" d="M1057,181h84v7.2h-84V181z"/>
+				</g>
+			</g>
+			<g id="user_profile-3">
+				<g id="notification_copy-2">
+					<path id="notification-4" class="st2" d="M1250,246h42c2.2,0,4,1.8,4,4v41.9c0,2.2-1.8,4-4,4h-42c-2.2,0-4-1.8-4-4V250
+						C1246,247.8,1247.8,246,1250,246z"/>
+				</g>
+				<g id="user_profile-4">
+					<circle class="st5" cx="1013.1" cy="271" r="25.1"/>
+					<path id="Rounded_Rectangle_528_copy-2" class="st3" d="M1057,277.7h72.5v7.2H1057V277.7z"/>
+					<path id="Rounded_Rectangle_528_copy_2-2" class="st3" d="M1057,259h84v7.2h-84V259z"/>
+				</g>
+			</g>
+			<g id="user_profile_copy">
+				<g id="notification_copy-3">
+					<path id="notification-5" class="st2" d="M1250,326h42c2.2,0,4,1.8,4,4v41.9c0,2.2-1.8,4-4,4h-42c-2.2,0-4-1.8-4-4V330
+						C1246,327.8,1247.8,326,1250,326z"/>
+				</g>
+				<g id="user_profile-5">
+					<circle class="st5" cx="1013.1" cy="351" r="25.1"/>
+					<path id="Rounded_Rectangle_528_copy-3" class="st3" d="M1057,357.7h72.5v7.2H1057V357.7z"/>
+					<path id="Rounded_Rectangle_528_copy_2-3" class="st3" d="M1057,339h84v7.2h-84V339z"/>
+				</g>
+			</g>
+		</g>
+		<path id="Rounded_Rectangle_538" class="st4" d="M954,34h63.1c2.2,0,4,1.8,4,4v53c0,2.2-1.8,4-4,4H954c-2.2,0-4-1.8-4-4V38
+			C950,35.8,951.8,34,954,34z"/>
+		<path id="Rounded_Rectangle_538_copy" class="st4" d="M1056.6,34h63.1c2.2,0,4,1.8,4,4v53c0,2.2-1.8,4-4,4h-63.1c-2.2,0-4-1.8-4-4
+			V38C1052.6,35.8,1054.4,34,1056.6,34z"/>
+		<path id="Rounded_Rectangle_538_copy_2" class="st4" d="M1159.2,34h63.1c2.2,0,4,1.8,4,4v53c0,2.2-1.8,4-4,4h-63.1
+			c-2.2,0-4-1.8-4-4V38C1155.2,35.8,1157,34,1159.2,34z"/>
+		<path id="Rounded_Rectangle_538_copy_3" class="st4" d="M1261.9,34h63.1c2.2,0,4,1.8,4,4v53c0,2.2-1.8,4-4,4h-63.1
+			c-2.2,0-4-1.8-4-4V38C1257.9,35.8,1259.7,34,1261.9,34z"/>
+	</g>
+</g>
+</svg>

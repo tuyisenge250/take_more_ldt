@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="288" viewBox="0 0 288 288">
+  <defs>
+    <style>
+      .cls-1, .cls-7 {
+        fill: #495d69;
+      }
+
+      .cls-1 {
+        opacity: 0.05;
+      }
+
+      .cls-2, .cls-4, .cls-5 {
+        opacity: 0.81;
+      }
+
+      .cls-3, .cls-4, .cls-5 {
+        fill: none;
+        stroke-miterlimit: 10;
+        stroke-width: 8px;
+      }
+
+      .cls-3, .cls-5 {
+        stroke: #495d69;
+      }
+
+      .cls-3 {
+        stroke-linecap: round;
+      }
+
+      .cls-4 {
+        stroke: #c1cf16;
+      }
+
+      .cls-6 {
+        fill: #c1cf16;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2" data-name="Layer 2">
+    <g id="Layer_1-2" data-name="Layer 1">
+      <g>
+        <rect class="cls-1" y="72" width="288" height="144" rx="72"/>
+        <g class="cls-2">
+          <path class="cls-3" d="M144,235.29l-47.72-8.12a25.83,25.83,0,0,1-20.18-17.3L63,180"/>
+        </g>
+        <g class="cls-2">
+          <path class="cls-3" d="M144,235.29l47.78-8.13a25.72,25.72,0,0,0,20.1-17.24L225,180"/>
+        </g>
+        <path class="cls-4" d="M90.17,117c.06-31.6,27-52.36,53.81-52.42h0c26.87-.06,53.49,20.58,53.64,52.18">
+        <animateTransform  accumulate="none" additive="replace" attributeName="transform" attributeType="XML" begin="0s" calcMode="linear" dur="3s" fill="remove" keyTimes="0 ; 0.5 ; 1" repeatCount="indefinite" restart="always" type="translateY" values="0 0 ; 0 7 ; 0 0">
+					</animateTransform>
+          </path>
+        <path class="cls-5" d="M117.43,170.57c-.16-12.46-.43-27,26.5-27h0c27.07,0,26.8,14.54,27.07,27">
+          </path>
+        <rect class="cls-6" x="135" y="224.57" width="18" height="18" rx="9"/>
+        <g class="cls-2">
+          <path class="cls-7" d="M144,8a19,19,0,1,1-19,19A19,19,0,0,1,144,8m0-8a27,27,0,0,0-27,27h0a27,27,0,0,0,54,0h0A27,27,0,0,0,144,0Z">
+          <animateTransform  accumulate="none" additive="replace" attributeName="transform" attributeType="XML" begin="0s" calcMode="linear" dur="1s" fill="remove" keyTimes="0 ; 0.5 ; 1" repeatCount="indefinite" restart="always" type="translateY" values="-7 0 ; 10 0 ; -7 0">
+					</animateTransform>
+          </path>
+        </g>
+        <g class="cls-2">
+          <path class="cls-7" d="M204.78,173a19.1,19.1,0,0,1,19.07,19.07v68.85A19.1,19.1,0,0,1,204.78,280H83.22a19.1,19.1,0,0,1-19.07-19.07V192.08A19.1,19.1,0,0,1,83.22,173H204.78m0-8H83.22a27.07,27.07,0,0,0-27.07,27.07v68.85A27.07,27.07,0,0,0,83.22,288H204.78a27.07,27.07,0,0,0,27.07-27.07V192.08A27.07,27.07,0,0,0,204.78,165Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
